@@ -1,0 +1,43 @@
+{
+    "Transcriber": {
+        "microphone": {
+            "input_device_index": 9,
+            "sample_rate": 16000,
+            "channels": 1,
+            "frame_duration_ms": 30
+        },
+        "speech_detection": {
+            "rms_threshold": 800,
+            "silence_threshold_ms": 200,
+            "pause_threshold_ms": 100,
+            "min_segment_duration_ms": 200
+        },
+        "model": {
+            "model_size": "tiny",
+            "device": "cpu",
+            "compute_type": "int8",
+            "language": "en"
+        }
+    },
+    "Vision": {
+        "input_device_index": 0,
+        "frame_width": 640,
+        "frame_height": 480,
+        "target_fps": 30,
+        "ear_threshold": 0.21,
+        "closed_frames_thresh": 15,
+        "display": "true",
+        "log_file": "drowsiness_log.csv",
+        "headless": "false"
+    },
+    "SpeechConfig": {
+        "model_path": "models/en_US-hfc_female-medium.onnx",
+        "config_path": "models/en_US-hfc_female-medium.onnx.json",
+        "sample_rate": 22050,
+        "channels": 1,
+        "output_device": null,
+        "block_size": 4098,
+        "text_q_maxsize": 100,
+        "speech_q_maxsize": 100
+    }
+}
